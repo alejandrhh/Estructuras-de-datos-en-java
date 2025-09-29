@@ -1,0 +1,27 @@
+-----sintaxis-----
+
+PriorityQueue<Integer> cola = new PriorityQueue<>();
+
+
+
+
+-----Priorityqueve-----
+
+Una PriorityQueue en Java es una cola donde los elementos se ordenan según su prioridad, en lugar del orden de inserción. Por defecto, utiliza el orden natural (min-heap), pero se puede usar un comparador personalizado para definir diferentes prioridades
+
+
+-----clases-----
+
+import java.util.PriorityQueue;
+
+
+
+-----métodos-----
+
+Método		Descripción
+add(E e)	Agrega un elemento a la cola
+offer(E e)	Agrega un elemento, retorna true si se pudo
+poll()		Retorna y elimina el elemento de mayor prioridad
+peek()		Retorna sin eliminar el elemento de mayor prioridad
+size()		Número de elementos en la cola
+isEmpty()	Comprueba si la cola está vacía.

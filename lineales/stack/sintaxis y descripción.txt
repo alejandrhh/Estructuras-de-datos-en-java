@@ -1,0 +1,33 @@
+-----Sintaxis-----
+
+Stack<Tipo> nombre = new Stack<>();
+
+
+
+-----Stack-----
+
+La Stack clase representa una pila de objetos de último en salir (LIFO). Devuelve el componente en el índice especificado. Devuelve una enumeración de los componentes de este vector.
+
+Un Stack (pila) es una estructura LIFO (Last In, First Out).
+Los elementos se agregan con push().
+Se eliminan con pop()
+Puedes ver el elemnto en la cima con peek().
+
+
+
+
+-----clase-----
+
+import java.util.Stack;
+
+
+
+
+-----métodos-----
+
+Método		Acción
+push(e)		Agrega un elemento al tope
+pop()		Elimina y retorna el tope
+peek()		Retorna el tope sin eliminar
+isEmpty()	Verifica si la pila está vacía
+search(e)	Devuelve la posición desde el tope (1-based), o -1 si no existe

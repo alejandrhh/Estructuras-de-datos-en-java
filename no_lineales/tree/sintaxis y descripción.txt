@@ -1,0 +1,11 @@
+-----sintaxis-----
+
+TreeSet<Tipo> nombre = new TreeSet<>();
+nombre.add(elemento);
+nombre.remove(elemento);
+
+
+
+-----Tree-----
+
+Un árbol es una estructura de datos jerárquica donde los datos se almacenan en forma de nodos conectados por aristas. Los árboles son estructuras de datos no lineales, a diferencia de los arrays, las listas enlazadas, las pilas y las colas.

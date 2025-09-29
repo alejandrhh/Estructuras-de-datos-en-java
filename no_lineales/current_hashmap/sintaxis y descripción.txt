@@ -1,0 +1,19 @@
+-----sintaxis-----
+
+ ConcurrentHashMap<String, Integer> mapa = new ConcurrentHashMap<>();
+
+-----Concurrent_hashmap-----
+
+ConcurrentHashMap proporciona diferentes métodos mediante los cuales podemos insertar y eliminar elementos. La clase ConcurrentHashMap proporciona diferentes operaciones masivas que se pueden aplicar de forma segura a mapas concurrentes.
+
+
+-----Métodos-----
+
+Método				        Descripción
+put(K key, V value)		    Agrega un par clave-valor
+get(Object key)			    Obtiene el valor de una clave
+replace(K key, V value)		Reemplaza el valor si la clave existe
+putIfAbsent(K key, V value)	Agrega el valor solo si no existe la clave
+remove(Object key)		    Elimina un par clave-valor
+keySet()			        Devuelve el conjunto de claves
+values()			        Devuelve la colección de valores.

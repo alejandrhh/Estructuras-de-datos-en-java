@@ -1,0 +1,11 @@
+-----Sintaxis-----
+
+int[] numeros = {5, 10, 15, 20};
+
+
+
+
+
+-----Array-----
+
+Un array es una estructura de datos que consiste en una colección de elementos ( valores o variables ) con el mismo tamaño de memoria, cada uno identificado por al menos un índice o clave de array. Una colección de estos elementos puede ser una tupla , conocida como tupla de índice.

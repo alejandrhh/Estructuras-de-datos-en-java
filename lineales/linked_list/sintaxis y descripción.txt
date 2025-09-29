@@ -1,0 +1,33 @@
+------Sintaxis------
+
+LinkedList<Tipo> nombre = new LinkedList<>();
+
+
+
+-----LinkedList-----
+
+Es una lista doblemente enlazada que proporciona una estructura de datos dinámica para almacenar elementos. A diferencia de las matrices, LinkedList permite insertar y eliminar elementos de forma eficaz tanto en los extremos como en el centro de la lista.
+
+
+
+
+------clase necesaria-----
+
+import java.util.LinkedList;
+
+
+-----Métodos-----
+
+Método		Descripción
+add(e)		Agrega al final
+addFirst(e)	Agrega al inicio
+addLast(e)	Agrega al final
+get(index)	Obtiene el elemento por índice
+getFirst()	Obtiene el primer elemento
+getLast()	Obtiene el último elemento
+remove()	Elimina el primer elemento
+removeFirst()	Elimina el primer elemento
+removeLast()	Elimina el último elemento
+size()		Devuelve la cantidad de elementos
+isEmpty()	Verifica si está vacía
+clear()		Elimina todos los elementos

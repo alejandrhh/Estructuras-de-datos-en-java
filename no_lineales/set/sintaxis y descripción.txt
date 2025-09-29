@@ -1,0 +1,30 @@
+-----sintaxis-----
+
+Set<String> conjunto = new HashSet<>();
+
+
+
+
+-----Set------
+
+Un Set en Java es una interfaz que extiende la interfaz Collection<E> y representa una colección que no contiene elementos duplicados. Los Sets no permiten almacenar elementos iguales, y algunas de sus implementaciones pueden mantener el orden de los elementos, mientras que otras no.
+
+
+
+
+-----clases-----
+
+import java.util.HashSet;
+import java.util.Set;
+
+
+-----métodos-----
+
+Método			        Descripción
+add(E e)		        Agrega un elemento al Set
+remove(Object o)	    Elimina un elemento del Set
+contains(Object o)	    Verifica si el Set contiene un elemento
+size()			        Devuelve el número de elementos
+isEmpty()		        Comprueba si el Set está vacío
+clear()			        Elimina todos los elementos
+iterator()		        Devuelve un iterador para recorrer el Set

@@ -1,0 +1,9 @@
+-----sintaxis-----
+
+ Map<String, List<String>> grafo = new HashMap<>();
+no existe una sintaxis en sí.
+
+
+-----graph-----
+
+Un grafo es una estructura de datos que consta de nodos (vértices) y aristas (conexiones entre los nodos). En Java, puedes implementar un grafo utilizando varias estructuras de datos, como listas de adyacencia o matrices de adyacencia.

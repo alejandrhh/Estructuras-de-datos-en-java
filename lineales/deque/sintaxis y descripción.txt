@@ -1,0 +1,35 @@
+-----Sintaxis-----
+
+Deque<Tipo> nombre = new ArrayDeque<>();
+
+
+
+
+
+-----Deque-----
+
+Deque significa cola de doble extremo, ya que permite la recuperación, adición y eliminación de datos desde ambos extremos. Por lo tanto, puede usarse como una pila (último en entrar, primero en salir) o una cola (primero en entrar, primero en salir) . Deque en Java es una extensión de la interfaz Queue .
+
+
+
+-----Clases necesarias-----
+
+import java.util.Deque;
+import java.util.ArrayDeque;
+
+
+-----Métodos del deque-----
+
+Método		Acción
+addFirst(e)	Inserta al inicio
+addLast(e)	Inserta al final
+removeFirst()	Elimina y retorna el primero
+removeLast()	Elimina y retorna el último
+peekFirst()	Consulta el primero (sin eliminar)
+peekLast()	Consulta el último (sin eliminar)
+isEmpty()	Verifica si el deque está vacío
+size()		Retorna el número de elementos
+
+
+push(e) → equivalente a addFirst(e)
+pop() → equivalente a removeFirst()

@@ -1,0 +1,32 @@
+----Sintaxis-----
+
+Queue<Tipo> nombre = new LinkedList<>();
+
+
+
+
+-----queue-----
+
+Una Queue en Java es una estructura que organiza los elementos en una secuencia donde las inserciones se realizan al final y las eliminaciones se realizan desde el principio. La interfaz Queue<E> extiende Collection<E> y añade métodos que son específicos para colas.
+
+
+Queue es una interfaz que representa una cola con orden FIFO (First In, First Out).
+
+Puedes agregar elementos al final y eliminar del frente.
+
+
+
+-----clases-----
+
+import java.util.Queue;
+import java.util.LinkedList;
+
+
+-----métodos-----
+
+Método		Descripción
+offer(e)	Agrega un elemento al final
+poll()		Elimina y retorna el primer elemento (o null 		si está vacía)
+peek()		Retorna el primer elemento sin eliminarlo (o 		null si está vacía)
+isEmpty()	Verifica si la cola está vacía
+size()		Retorna el tamaño de la cola.

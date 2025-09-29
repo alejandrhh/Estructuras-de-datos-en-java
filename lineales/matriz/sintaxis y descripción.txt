@@ -1,0 +1,14 @@
+-----Sintaxis-----
+
+int[][] matriz;
+nombre = new tipo[filas][columnas];
+
+int[][] matriz = new int[3][4];
+
+
+
+
+
+-----Matrices-----
+
+En Java, las matrices son una estructura de datos fundamental que te permite almacenar varios valores del mismo tipo en una sola variable. Las matrices se utilizan para organizar datos de forma eficaz y pueden definirse e inicializarse de varias formas.

@@ -1,0 +1,27 @@
+-----sintaxis-----
+
+ Hashtable<String, Integer> tabla = new Hashtable<>();
+
+
+-----hash table-----
+
+ La clase Java Hashtable implementa Map, que asigna claves a valores. Utiliza el concepto de hash, donde cada clave se convierte mediante una función hash en un índice distinto dentro de un array. El índice funciona como ubicación de almacenamiento para el valor coincidente.
+
+
+-----librerías-----
+
+import java.util.Hashtable;
+
+
+-----métodos-----
+
+Método				Descripción
+put(K key, V value)		Agrega un par clave-valor
+get(Object key)			Obtiene el valor de una clave
+remove(Object key)		Elimina un par clave-valor
+containsKey(Object key)		Verifica si existe una clave
+containsValue(Object value)	Verifica si existe un valor
+keySet()			Devuelve todas las claves
+values()			Devuelve todos los valores
+isEmpty()			Comprueba si está vacío
+size()				Número de elementos.

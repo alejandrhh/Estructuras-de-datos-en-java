@@ -1,0 +1,28 @@
+-----sintaxis-----
+
+ Map<String, String> mapa = new HashMap<>();
+
+
+-----Map-----
+
+Los mapas de Java son herramientas potentes para organizar datos mediante pares clave-valor, lo que facilita el almacenamiento, la búsqueda y la recuperación de información. Elegir el tipo de mapa adecuado y usarlo eficazmente puede mejorar el rendimiento de tu aplicación.
+
+
+
+-----clases-----
+
+import java.util.HashMap;
+import java.util.Map;
+
+
+------métodos-----
+
+Método				        Descripción
+put(K key, V value)		    Agrega un par clave-valor
+get(Object key)			    Obtiene el valor asociado a una clave
+remove(Object key)		    Elimina un par clave-valor
+containsKey(Object key)		Verifica si existe una clave
+containsValue(Object value)	Verifica si existe un valor
+keySet()			        Devuelve todas las claves
+values()			        Devuelve todos los valores
+entrySet()			        Devuelve un conjunto de pares clave-valor.
